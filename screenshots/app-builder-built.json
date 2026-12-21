@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "BZ | The Fork",
+      "hasCanvas": false,
+      "bodyTextLen": 1458,
+      "bodyTextHash": "4c6c166f049acb01fa5a50d8df4a7d99ef73aa9b999cec0658a57a4dec161a21",
+      "bodyTextPrefix": "BZ / JUTZ PRIVATE ASSESSMENT, VISUALIZED THE FORK LOUISVILLE · A",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "BZ | The Fork",
+      "hasCanvas": false,
+      "bodyTextLen": 1427,
+      "bodyTextHash": "00e6b8d1fd2e6d84439d21237a3a0b054e22d9b09e265f758a5176f47588231c",
+      "bodyTextPrefix": "BZ / JUTZ THE FORK LOUISVILLE · AUDIO / AI / SOFTWARE Creative T",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

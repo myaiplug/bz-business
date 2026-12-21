@@ -1,0 +1,59 @@
+Build: BZ | Creative Technologist Portfolio
+
+Create an Awwwards-caliber, immersive personal portfolio for Brian "BZ" Jutz, positioned as a Creative Technologist, AI Product Innovator, and Audio Software Specialist.
+
+Primary objective
+
+Create a premium professional portfolio that attracts:
+
+- Remote Creative Technologist opportunities.
+- AI product development opportunities.
+- Audio software and creative technology collaborations.
+- Technical product consulting and independent clients.
+
+Source material
+
+Start by inspecting:
+
+- https://nodaw-labs-hub.vercel.app/
+- https://github.com/myaiplug
+- https://myaiplug.github.io/coproducer-web/index.html
+- https://myaiplug.github.io/ScrewAI-App/
+- https://liminal-stemsplit.onrender.com/
+- https://the-archive-of-things-made-w5du41.v2.appdeploy.ai/
+
+Discover the strongest public repositories and live projects. Verify functionality, technologies, ownership, and implementation status. Never fabricate achievements, statistics, technical capabilities, or completed projects.
+
+Art direction
+
+Luxury experimental creative technology. Black, graphite, chrome, restrained electric blue and violet. Exceptional typography, spatial composition, motion design, subtle grain, waveform visualizations, and sophisticated interactions.
+
+Reference quality: Awwwards SOTD-level digital experiences, Teenage Engineering, Nothing, Linear, Apple, and premium audio hardware interfaces.
+
+Avoid generic SaaS templates, generic AI imagery, stock developer photography, excessive gradients, and predictable dashboard layouts.
+
+Required workflow
+
+1. Inspect source websites and GitHub repositories.
+2. Inventory verified projects and evidence.
+3. Identify the strongest professional narrative.
+4. Generate exactly three distinctly different visual directions.
+5. Present the directions for selection.
+6. After selection, build the responsive interactive portfolio.
+7. Test navigation, responsiveness, accessibility, loading performance, animations, and all external links.
+8. Deliver the working project and a clear deployment handoff.
+
+Content architecture
+
+- Cinematic introduction and positioning.
+- Selected projects with detailed case studies.
+- Audio engineering and AI innovation.
+- Software and application development.
+- Creative automation and workflow architecture.
+- Technical capabilities.
+- Professional background and philosophy.
+- Contact and hiring information.
+
+Make the work itself the centerpiece. Demonstrate actual products, real interfaces, technical decisions, and tangible outcomes.
+
+The finished experience must communicate that this is a multidisciplinary creative technologist who identifies problems, conceptualizes solutions, builds prototypes, and turns creative workflows into usable technology.
